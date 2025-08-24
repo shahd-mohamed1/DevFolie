@@ -1,0 +1,523 @@
+*{
+    scroll-behavior: smooth;
+     box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+html
+{
+    scroll-padding-top: 50px;
+    background-color: #F5F5F5;
+   
+}
+#home{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../imgs/hero-bg.jpg");
+    background-size: cover;
+    background-position: center;
+     background-attachment: fixed;
+}
+.home-item h1{
+    font-size: 72px;
+    font-weight: 700;
+}
+#home .typing::after{
+content: " ";
+animation: typing 3s infinite alternate;
+font-size: 40px;
+font-weight: 600;
+}
+@keyframes typing {
+  0% {
+    content: "|";
+  }
+  2% {
+    content: "D|";
+  }
+  4% {
+    content: "De|";
+  }
+  6% {
+    content: "Dev|";
+  }
+  8% {
+    content: "Deve|";
+  }
+  10% {
+    content: "Devel|";
+  }
+  12% {
+    content: "Develo|";
+  }
+  14% {
+    content: "Develop|";
+  }
+  16% {
+    content: "Develope|";
+  }
+  30% {
+    content: "Developer|";
+  }
+  32% {
+    content: "Develope|";
+  }
+  34% {
+    content: "Develop|";
+  }
+  36% {
+    content: "Develo|";
+  }
+  38% {
+    content: "Devel|";
+  }
+  40% {
+    content: "Deve|";
+  }
+  42% {
+    content: "Dev|";
+  }
+  44% {
+    content: "De|";
+  }
+  46% {
+    content: "D|";
+  }
+  48% {
+    content: "|";
+  }
+  50% {
+    content: "D|";
+  }
+  52% {
+    content: "De|";
+  }
+  54% {
+    content: "Des|";
+  }
+  56% {
+    content: "Desi|";
+  }
+  58% {
+    content: "Desig|";
+  }
+  60% {
+    content: "Design|";
+  }
+  62% {
+    content: "Designe|";
+  }
+  80% {
+    content: "Designer|";
+  }
+  82% {
+    content: "Designe|";
+  }
+  84% {
+    content: "Design|";
+  }
+  86% {
+    content: "Desig|";
+  }
+  88% {
+    content: "Desi|";
+  }
+  90% {
+    content: "Des|";
+  }
+  92% {
+    content: "De|";
+  }
+  94% {
+    content: "D|";
+  }
+  100% {
+    content: "|";
+  }
+}
+
+  .progress {
+   width: 100%;
+   height: 10px;
+   background-color: #cde1f8;
+   margin-top: 10px;
+   margin-bottom: 30px;
+   border-radius: 0px;
+ }
+
+ .progress>div {
+   height: 100%;
+   background-color: #0078ff;
+
+ }
+
+ .html {
+
+   width: 85%;
+
+ }
+
+ .css {
+
+   width: 75%;
+
+ }
+
+ .php {
+
+   width: 50%;
+
+ }
+
+ .js {
+
+   width: 90%;
+
+ }
+
+ figcaption h5 {
+   line-height: 32px;
+   color: rgb(30, 30, 30);
+ }
+
+ figcaption span {
+   color: rgb(78, 78, 78);
+   font-size: 16px;
+ }
+
+ .about-content h3 {
+   position: relative;
+   margin-bottom: 40px;
+ }
+
+ .about-content h3::after {
+   content: "";
+   width: 14%;
+   height: 3px;
+   background-color: #0078ff;
+   position: absolute;
+   top: 110%;
+   left: 0px;
+ }
+
+ .icon {
+   background-color: white;
+   width: 120px;
+   height: 120px;
+   border-radius: 50%;
+   border: 10px solid rgb(0, 120, 255);
+   transition: all .5s;
+ }
+
+ .icon i {
+   font-size: 40px;
+
+ }
+ .basant span{
+    color: 
+rgb(78, 78, 78);
+ }
+
+ .icon:hover {
+   background-color: #0078ff;
+   color: white;
+   border-color: rgb(205, 225, 248);
+ }
+
+ .icons {
+   width: 80px;
+   height: 80px;
+   border-radius: 50%;
+   border: 10px solid;
+   border-color: rgb(205, 225, 248);
+   color: white;
+   padding-top: 10px;
+ }
+
+ .icons i {
+   font-size: 30px;
+ }
+
+ #counter {
+   background-image: linear-gradient(rgb(0, 120, 255, 0.7)), url(../imgs/counters-bg.jpg);
+   background-position: center center;
+   background-size: cover;
+   background-attachment: fixed;
+
+ }
+
+ 
+  #blog h2
+  {
+  font-size: 3rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  }
+#cards h2
+{
+ font-size: 3rem;
+  font-weight: bold;
+  text-transform: uppercase;  
+}
+
+
+ /* ************************************88 */
+
+ /* portofolio */
+ .portfoli{
+  margin-top: 90px;
+ }
+.count,
+.cursol1,
+.contact {
+  background-position: center center;
+  background-attachment: fixed;
+  padding: 150px 0;
+}
+
+.contact {
+  background-image: linear-gradient(#1a6dccd3, #1a6dcca3),
+    url(../imgs/counters-bg.jpg);
+}
+.cursol1 {
+  background-image: linear-gradient(#1a6dccd3, #1a6dcca3),
+    url(../imgs/overlay-bg\ \(1\).jpg);
+}
+.contact1{
+  background-image: linear-gradient(#1a6dccd3, #1a6dcca3),
+    url(../imgs/overlay-bg\ \(1\).jpg);
+    background-position: center center;
+  background-attachment: fixed;
+  padding: 150px 0;
+}
+.count .icon,
+.count span,
+.count p {
+  color: #fff;
+}
+.count .icon {
+  height: 70px;
+  width: 70px;
+  border-radius: 50%;
+  border: 8px solid #cde1f8;
+}
+.count .icon i {
+  transform: translateY(40%);
+}
+.count .counter p {
+  font-size: 32px;
+  font-weight: 400;
+  margin-bottom: 8px;
+}
+.portfoli .card-body .details span {
+  font-size: 13px;
+  font-weight: 400;
+  color: #4e4e4e;
+}
+.portfoli .card-body .details .left,
+.portfoli .card-body .but {
+  color: #0078ff;
+}
+.portfoli .card-body .but {
+  font-size: 40px;
+  font-weight: 400;
+}
+
+.portfoli .card img {
+  transition: transform 1s;
+}
+.portfoli .card:hover img {
+  transform: scale(1.3);
+}
+.portfoli .card,
+.services .card {
+  border: none;
+}
+
+/* cursol */
+.blog{
+  margin-top: 100px;
+  margin-bottom: 100px;
+}
+.carousel-indicators [data-bs-target] {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+.bg-body-tertiary {
+  background-color: #fff !important;
+}
+.blog .card .footer .left img {
+  width: 30px;
+  border-radius: 50%;
+}
+.blog .card .card-body h3 {
+  font-size: 1.3125rem;
+  font-weight: 500;
+  transition: color 1s;
+}
+.blog .card .card-body h3:hover,
+.blog .footer .left a:hover {
+  color: #0078ff;
+}
+.blog .card .card-body p,
+.blog .footer .left a {
+  font-size: 16px;
+  font-weight: 400;
+}
+.blog .footer {
+  border-top: #d1d1d1 solid 1px;
+  background-color: #f8f8f8;
+}
+.blog .footer .left a {
+  color: #777175;
+  transition: color 1s;
+}
+.blog .card .box {
+  color: #fff;
+  text-align: center;
+  padding: 0 5px;
+  width: 60px;
+  background-color: #0178ff;
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translate(-50%, 50%);
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 500;
+}
+/* contact */
+.contact .title {
+  font-weight: 500;
+}
+.contact .title h5::after {
+  content: "";
+  height: 3px;
+  width: 16%;
+  background-color: #0478fa;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+.contact .btn {
+  border: 8px solid #0078ff;
+  background-color: #0078ff;
+  transition: background-color 0.5s, border-color 0.5s;
+}
+.contact .btn:hover,
+.social div:hover {
+  background-color: #3393ff;
+  border-color: #cde1f8;
+}
+.social div {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 4px solid #0078ff;
+  margin-right: 10px;
+}
+.contact .content i {
+  color: #0078ff;
+}
+.social div i {
+  transform: translateY(25%);
+}
+.contact .content .prg {
+  font-size: 1.25rem;
+  font-weight: 300;
+}
+.contact .content p span {
+  font-size: 16px;
+  font-weight: 400;
+}
+footer {
+  background-color: #135baefc;
+  box-shadow: 0 2px 10 #0478fa;
+}
+/* NAV BAR*/
+.navbar .dropdown:hover > .dropdown-menu,
+.navbar .dropend:hover > .dropdown-menu {
+  display: block;
+  margin-top: 0.125rem;
+}
+.navbar .dropdown-menu .dropdown-item:hover,
+.navbar .dropdown-menu .dropend:hover {
+  color: #0478fa;
+  background-color: #fff;
+}
+.navbar {
+  background-color: rgba(0, 0, 0, 0.9) !important;
+}
+.navbar .nav-link {
+  color: inherit;
+}
+
+.navbar .navbar-nav > li {
+  padding-left: 20px;
+}
+.navbar .navbar-nav .na.active,
+.navbar .navbar-nav .na:hover {
+  color: #0478fa;
+}
+
+@media screen and (min-width: 992px) {
+  .navbar .dropend:hover > .dropdown-menu {
+    transform: translate(80%, -20%);
+  }
+  .navbar .navbar-nav li .na {
+    position: relative;
+  }
+  .navbar .navbar-nav li .na::before {
+    content: "";
+    position: absolute;
+    height: 1.5px;
+    width: 0;
+    background-color: #fff;
+    bottom: -2px;
+    left: 0;
+    transition: width 0.3s ease;
+  }
+  .navbar .navbar-nav li .na:hover::before {
+    width: 85%;
+  }
+  .navbar .navbar-nav .na.active::before {
+    width: 80%;
+  }
+  .navbar .navbar-nav .na.active,
+  .navbar .navbar-nav .na:hover {
+    color: #fff;
+  }
+}
+aside .icon {
+  width: 40px;
+  height: 40px;
+  background-color: #0478fa;
+}
+aside {
+  bottom: 20px;
+  right: 20px;
+  position: fixed;
+  z-index: 999;
+}
+.portfoli p::after{
+   content: "";
+  height: 5px;
+  width: 3%;
+  background-color: #0478fa;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  margin-left: 620px;
+ top: 100px;
+}
+.blog p::after{
+  content: "";
+  height: 5px;
+  width: 3%;
+  background-color: #0478fa;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  margin-left: 620px;
+  top: 100px;
+}
+
